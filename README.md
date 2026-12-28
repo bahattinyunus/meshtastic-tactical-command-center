@@ -2,6 +2,9 @@
 
 # 📡 Meshtastic Taktik Komünikasyon Ağı: Yeni Nesil Otonom Mesh Ekosistemi
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 <div align="center">
   <img src="https://img.shields.io/badge/System_Status-Combat_Ready-brightgreen?style=for-the-badge&logo=opsgenie" alt="Status" />
   <img src="https://img.shields.io/badge/Encryption_Standard-AES--256--CTR-red?style=for-the-badge&logo=linux-foundation" alt="Security" />
